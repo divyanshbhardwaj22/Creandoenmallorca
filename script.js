@@ -89,7 +89,7 @@ es: {
     'port-gestion': 'BIENES RAÍCES',
     'work-more': 'Ver más proyectos',
     'clients-label': 'Colaboradores',
-    'clients-title': 'Confían en',
+    'clients-title': 'Confían en nosotros',
     'clients-sub': 'Agradecemos a los clientes y colaboradores que han trabajado con nosotros.',
     'contact-label': 'Contáctanos',
     'contact-title': 'Creemos algo juntos.',
@@ -219,6 +219,7 @@ es: {
         { name: 'Logo 8', src: 'img/logos/15.png' },
         { name: 'Logo 8', src: 'img/logos/16.png' },
         { name: 'Logo 8', src: 'img/logos/17.png' },
+        { name: 'Logo 8', src: 'img/logos/18.png' },
     ];
 
     const track = document.getElementById('clientsTrack');
